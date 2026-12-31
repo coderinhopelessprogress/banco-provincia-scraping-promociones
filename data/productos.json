@@ -37,48 +37,12 @@
   },
   {
     "categoria": "beneficios de cdni",
-    "id": "viajesqr-1097",
-    "titulo": "Pagá tus viajes con tu QR desde la app",
-    "vigencia": "Todos los días",
-    "rubro": "viajes_qr_cdni",
-    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/viajes_qr_cdni",
-    "porcentaje": "50% de ahorro",
-    "legales": null,
-    "tope": null,
-    "condiciones_detalladas": []
-  },
-  {
-    "categoria": "beneficios de cdni",
-    "id": "beneficio_librerias-561",
-    "titulo": "Renová tu biblioteca con esta promo",
-    "vigencia": "Lunes y martes",
-    "rubro": "librerias_pictograma",
-    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/librerias_pictograma",
-    "porcentaje": "10% de ahorro",
-    "legales": null,
-    "tope": null,
-    "condiciones_detalladas": []
-  },
-  {
-    "categoria": "beneficios de cdni",
-    "id": "especiallocalidades-1069",
-    "titulo": "Disfrutá de promociones exclusivas en tu localidad",
-    "vigencia": "Lunes a jueves",
-    "rubro": "3arroyosespecial",
-    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/3arroyosespecial",
-    "porcentaje": "15% de ahorro",
-    "legales": null,
-    "tope": null,
-    "condiciones_detalladas": []
-  },
-  {
-    "categoria": "beneficios de cdni",
-    "id": "1317cercania-1104",
-    "titulo": "Especial Cuenta DNI 13/17: ¡Ahorrá en Comercio de barrio!",
+    "id": "comerciosdebarrio-1107",
+    "titulo": "¡Comprá y ahorrá en tu comercio de barrio!",
     "vigencia": "Lunes a viernes",
-    "rubro": "cercania_13_17",
-    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/cercania_13_17",
-    "porcentaje": "30% de ahorro",
+    "rubro": "icono comercios de barrio",
+    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/icono-comercios-verano",
+    "porcentaje": "20% de ahorro",
     "legales": null,
     "tope": null,
     "condiciones_detalladas": []
@@ -145,24 +109,36 @@
   },
   {
     "categoria": "beneficios de cdni",
-    "id": "farmaciasyperfumerias-1046",
-    "titulo": "Beneficio en farmacias y perfumerías",
-    "vigencia": "Miércoles y jueves",
-    "rubro": "perfumeria_pictograma",
-    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/perfumeria_pictograma",
-    "porcentaje": "10% de ahorro",
+    "id": "especialypf-1095",
+    "titulo": "¿Salís a la ruta? Pará en YPF Full y ahorrá",
+    "vigencia": "Sábado y domingo",
+    "rubro": "LOGO_YPF_FULL",
+    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/LOGO_YPF_FULL",
+    "porcentaje": "25% de ahorro",
     "legales": null,
     "tope": null,
     "condiciones_detalladas": []
   },
   {
     "categoria": "beneficios de cdni",
-    "id": "changomas-1073",
-    "titulo": "Vamos al super sin excusas",
-    "vigencia": "Jueves",
-    "rubro": "logo changomas",
-    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/logo_changomas",
-    "porcentaje": "20% de ahorro",
+    "id": "viajesqr-1097",
+    "titulo": "Viajá en colectivo o en subte con tu QR",
+    "vigencia": "Todos los días",
+    "rubro": "viajes_qr_cdni",
+    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/viajes_qr_cdni",
+    "porcentaje": "50% de ahorro",
+    "legales": null,
+    "tope": null,
+    "condiciones_detalladas": []
+  },
+  {
+    "categoria": "beneficios de cdni",
+    "id": "1317cercania-1104",
+    "titulo": "En tu barrio, tenés descuentos todos los días",
+    "vigencia": "Todos los días",
+    "rubro": "cercania_13_17",
+    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/cercania_13_17",
+    "porcentaje": "30% de ahorro",
     "legales": null,
     "tope": null,
     "condiciones_detalladas": []
@@ -170,8 +146,8 @@
   {
     "categoria": "beneficios de cdni",
     "id": "1317gastronomia-1105",
-    "titulo": "Cuenta DNI 13/17: ¡Date un gustito y ahorrá!",
-    "vigencia": "Sábado y domingo",
+    "titulo": "Todos los días, una salida épica, solo o con amigos",
+    "vigencia": "Todos los días",
     "rubro": "icono_gastronomia_1317",
     "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/icono_gastronomia_1317",
     "porcentaje": "35% de ahorro",
@@ -181,24 +157,12 @@
   },
   {
     "categoria": "beneficios de cdni",
-    "id": "tarjeteaconcuentadni-1096",
-    "titulo": "Tarjeteá con Cuenta DNI",
+    "id": "especialgastronomia-1092",
+    "titulo": "En vacaciones, salí a comer y ahorrá",
     "vigencia": "Todos los días",
-    "rubro": "pictograma_cuotas",
-    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/pictograma_cuotas",
-    "porcentaje": "3",
-    "legales": null,
-    "tope": null,
-    "condiciones_detalladas": []
-  },
-  {
-    "categoria": "beneficios de cdni",
-    "id": "marcasdestacadas-1093",
-    "titulo": "¡Disfrutá de nuestras marcas!",
-    "vigencia": "Todos los días",
-    "rubro": "marcas_destacadas",
-    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/marcas_destacadas",
-    "porcentaje": "30% de ahorro",
+    "rubro": "gastronomia_invierno2025",
+    "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/gastronomia_invierno2025",
+    "porcentaje": "25% de ahorro",
     "legales": null,
     "tope": null,
     "condiciones_detalladas": []
@@ -206,7 +170,7 @@
   {
     "categoria": "beneficios de cdni",
     "id": "beneficiouniversidades-1091",
-    "titulo": "Lo que necesites para la facu, con Cuenta DNI",
+    "titulo": "Arrancá el año de cursada ahorrando con Cuenta DNI",
     "vigencia": "Todos los días",
     "rubro": "icono_universidades",
     "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/icono_univdersidades",
@@ -218,7 +182,7 @@
   {
     "categoria": "beneficios de cdni",
     "id": "feriasymercados-1090",
-    "titulo": "Aprovechá las Ferias y Mercados Bonaerenses",
+    "titulo": "Llená la bolsa en Ferias y Mercados Bonaerenses",
     "vigencia": "Todos los días",
     "rubro": "provincia",
     "imagen": "https://www.bancoprovincia.com.ar/CDN/Get/provincia",
@@ -577,15 +541,6 @@
     "legales": "(*) COSTO FINANCIERO TOTAL NOMINAL ANUAL 0,00%. INTERÉS: TASA NOMINAL ANUAL 0,00%. TASA EFECTIVA ANUAL 0,00%. (1) PROMOCIÓN VÁLIDA LOS VIERNES Y SABADOS DESDE EL 1 DE SEPTIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026 EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE SOLO CUATRO (4) CUOTAS Y SOLO SEIS (6) CUOTAS SIN INTERÉS Y 10% DE DESCUENTO PARA COMPRAS REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA Y/O MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVES DE LECTURA DE CÓDIGO QR O TECNOLOGIA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGIA SIN CONTACTO (NFC) SERÁ VALIDADA UNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. SIN TOPE DE REINTEGRO. EL MISMO SE VERÁ REFLEJADO COMO BONIFICACIÓN HASTA EN EL RESUMEN SIGUIENTE A AQUEL EN EL QUE INGRESE EL CONSUMO. NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS VIGENTES. LA PROMOCIÓN NO APLICA EN COMPRAS REALIZADAS CON TARJETA A TRAVÉS DE MPOS Y/O BOTÓN DE PAGO S.A. Y COMPRAS CON BILLETERAS VIRTUALES, PLATAFORMAS DE PAGO, Y/O PORTALES DE PAGO ON-LINE. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n40.000.- EN CUATRO CUOTAS SIN INTERÉS, EL CLIENTE ABONARÁ CUATRO CUOTAS MENSUALES DE $\nPESOS\n10.000.- CADA UNA Y RECIBE UN REINTEGRO DE $\nPESOS\n4.000.- (2) PROMOCIÓN VÁLIDA TODOS LOS DÍAS. VIGENCIA DESDE EL 01/08/2026 HASTA EL 31/12/2026 EN EL ÁMBITO DE LA PROVINCIA DE BUENOS AIRES Y CIUDAD AUTÓNOMA DE BUENOS AIRES. BENEFICIO DE DOCE (12) CUOTAS FIJAS SIN INTERES PARA COMPRAS REALIZADAS CON TARJETAS DE CRÉDITO VISA Y/O MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS A LA PROMOCIÓN, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVES DE LECTURA DE CÓDIGO QR O TECNOLOGIA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGIA SIN CONTACTO (NFC) SERÁ VALIDADA UNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. SIN VOLUMEN MÁXIMO DE VENTAS. NO ACUMULABLE CON OTRAS PROMOCIONES. LA PROMOCIÓN NO APLICA EN VENTAS REALIZADAS A TRAVÉS DE CANALES, DISPOSITIVOS O PLATAFORMAS NO HABILITADOS. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n120.000.- EN DOCE CUOTAS SIN INTERÉS, EL CLIENTE ABONARÁ DOCE CUOTAS M ENSUALES DE $\nPESOS\n10.000.- CADA UNA. PARA MÁS INFORMACIÓN COMUNÍQUESE AL 0810-222-2776. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO AL CONTADO, EN CONCORDANCIA CON LA RESOLUCIÓN 51 Y 240–E/2017. MINISTERIO DE PRODUCCIÓN DE LA NACIÓN, SECRETARÍA DE COMERCIO. BANCO DE LA PROVINCIA DE BUENOS AIRES. CUIT 33-99924210-9. CALLE 7 N°726. LA PLATA. PROVINCIA DE BUENOS AIRES. CARTERA DE CONSUMO/COMERCIAL. (**) COSTO FINANCIERO TOTAL NOMINAL ANUAL: 31,57%. TASA NOMINAL ANUAL 31,57%. TASA EFECTIVA ANUAL 36,56%. PROVINCIA CUOTAS MAX: VIGENCIA DESDE EL 15/07/2026 HASTA EL 31/12/2026 EN EL ÁMBITO DE LA PROVINCIA DE BUENOS AIRES Y CIUDAD AUTÓNOMA DE BUENOS AIRES. BENEFICIO DE DOCE (12) CUOTAS FIJAS CON INTERÉS PARA COMPRAS REALIZADAS CON TARJETAS DE CRÉDITO VISA Y/O MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS A LA PROMOCIÓN, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVÉS DE LECTURA DE CÓDIGO QR O TECNOLOGÍA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGÍA SIN CONTACTO (NFC) SERÁ VALIDADA ÚNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. SIN VOLUMEN MÁXIMO DE VENTAS. RUBROS EXCLUIDOS: AUTOPISTAS Y PEAJES, COMBUSTIBLES, BARES AMERICANOS/CONFITERÍAS, FAST FOOD, POOL, BARRA/BILLARES/JUEGOS DE SALÓN, JUEGOS DE AZAR / APUESTAS, AGENCIAS DE TURISMO / SUPERMERCADOS / ALIMENTOS. NO ACUMULABLE CON OTRAS PROMOCIONES. LA PROMOCIÓN NO APLICA EN VENTAS REALIZADAS A TRAVÉS DE CANALES, DISPOSITIVOS O PLATAFORMAS NO HABILITADOS EXPRESAMENTE PARA LA PRESENTE ACCIÓN. LAS CUOTAS SERÁN FIJAS, CONFORME LAS CONDICIONES DE FINANCIACIÓN VIGENTES AL MOMENTO DE LA OPERACIÓN QUE PODRÁN CONSULTAR INGRESANDO A WWW.BANCORPROVINCIA.COM.AR. BANCO PROVINCIA A SU EXCLUSIVO CRITERIO SE RESERVA EL DERECHO UNILATERAL DE SUSPENDER O INTERRUMPIR, TOTAL, PARCIAL O TEMPORALMENTE, EL SERVICIO “PROVINCIA CUOTAS MAX” DE MANERA INMEDIATA EN CUALQUIER MOMENTO, LO QUE BAJO NINGÚN ASPECTO IMPORTARÁ RESPONSABILIDAD ALGUNA DEL BANCO PARA MÁS INFORMACIÓN COMUNÍQUESE CON SU AGENTE O AL 0810-222-2776. BANCO DE LA PROVINCIA DE BUENOS AIRES. CUIT 33-99924210-9. CALLE 7 N° 726, LA PLATA, PROVINCIA DE BUENOS AIRES. WWW.BANCOPROVINCIA.COM.AR. CARTERA DE CONSUMO/COMERCIAL."
   },
   {
-    "categoria": "beneficios de especial_indumentaria",
-    "titulo": "Especial Indumentaria y casas de deportes",
-    "rubro": null,
-    "porcentaje": "20% + 9",
-    "condiciones": null,
-    "locales_adheridos": [],
-    "legales": "COSTO FINANCIERO TOTAL NOMINAL ANUAL 0,00%. TASA NOMINAL ANUAL 0,00%. TASA EFECTIVA ANUAL 0,00%. PROMOCIÓN VÁLIDA LOS DÍAS MIERCOLES DEL 01 DE SEPTIEMBRE AL 31 DE DICIEMBRE 2026 EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE HASTA NUEVE (9) CUOTAS SIN INTERÉS Y 20% DE DESCUENTO PARA COMPRAS REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA Y/O MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVES DE LECTURA DE CÓDIGO QR O TECNOLOGIA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGIA SIN CONTACTO (NFC) SERÁ VALIDADA UNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. TOPE DE REINTEGRO: $\nPESOS\n20.000.- POR TRANSACCIÓN. EL MISMO SE VERÁ REFLEJADO COMO BONIFICACIÓN HASTA EN EL RESUMEN SIGUIENTE A AQUEL EN EL QUE INGRESE EL CONSUMO. NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS VIGENTES. LA PROMOCIÓN NO APLICA EN COMPRAS REALIZADAS CON TARJETA A TRAVÉS DE MPOS Y/O BOTÓN DE PAGO S.A. Y COMPRAS CON BILLETERAS VIRTUALES, PLATAFORMAS DE PAGO, Y/O PORTALES DE PAGO ON-LINE. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n180.000.- EN NUEVE CUOTAS SIN INTERÉS, EL CLIENTE ABONARÁ NUEVE CUOTAS MENSUALES DE $\nPESOS\n20.000.- CADA UNA Y RECIBE UN REINTEGRO DE $\nPESOS\n20.000.- PARA MÁS INFORMACIÓN O LIMITACIONES APLICABLES CONSULTE EN EL 0810-222-2776. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO AL CONTADO, EN CONCORDANCIA CON LA RESOLUCIÓN 51 Y 240–E/2017. MINISTERIO DE PRODUCCIÓN DE LA NACIÓN, SECRETARÍA DE COMERCIO. BANCO DE LA PROVINCIA DE BUENOS AIRES. CUIT 33-99924210-9. CALLE 7 N°726. LA PLATA. CARTERA DE CONSUMO/COMERCIAL."
-  },
-  {
     "categoria": "beneficios de Decathlon",
     "titulo": "Todos los días",
     "rubro": "En Decathlon",
@@ -721,104 +676,13 @@
     "legales": "(*) CFTNA: 0,00% (COSTO FINANCIERO TOTAL NOMINAL ANUAL) (*) COSTO FINANCIERO TOTAL NOMINAL ANUAL (CFTNA) 0,00%. INTERÉS: TASA NOMINAL ANUAL (TNA) 0,00%. TASA EFECTIVA ANUAL (TEA) 0,00%. PPROMOCIÓN VÁLIDA TODOS LOS DÍAS DESDE EL 1 DE SEPTIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026 EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE SOLO CUATRO (4) CUOTAS Y SOLO SEIS (6) CUOTAS SIN INTERÉS PARA COMPRAS REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA Y/O MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVES DE LECTURA DE CÓDIGO QR O TECNOLOGIA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGIA SIN CONTACTO (NFC) SERÁ VALIDADA UNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS VIGENTES. LA PROMOCIÓN NO APLICA EN COMPRAS REALIZADAS CON TARJETA A TRAVÉS DE MPOS Y/O BOTÓN DE PAGO S.A. Y COMPRAS CON BILLETERAS VIRTUALES, PLATAFORMAS DE PAGO, Y/O PORTALES DE PAGO ON-LINE. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n40.000.- EN CUATRO CUOTAS SIN INTERÉS, EL CLIENTE ABONARÁ CUATRO CUOTAS MENSUALES DE $\nPESOS\n10.000.- CADA UNA. PARA MÁS INFORMACIÓN O LIMITACIONES APLICABLES CONSULTE EN EL 0810-222-2776. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO AL CONTADO, EN CONCORDANCIA CON LA RESOLUCIÓN 51 Y 240–E/2017. MINISTERIO DE PRODUCCIÓN DE LA NACIÓN, SECRETARÍA DE COMERCIO. BANCO DE LA PROVINCIA DE BUENOS AIRES. CUIT 33-99924210-9. CALLE 7 N°726. LA PLATA. CARTERA DE CONSUMO/COMERCIAL."
   },
   {
-    "categoria": "beneficios de gastronomia",
-    "titulo": "Todos los jueves y viernes",
-    "rubro": "En Gastronomía",
-    "porcentaje": "20%",
-    "condiciones": "Exclusivo para paquetes Logros y Solidez y paquetes Evolución y Experiencia | Tope de reintegro: $\nPesos\n 20.000 por transacción. | Venta presencial.",
-    "locales_adheridos": [
-      {
-        "nombre": "antares_logo",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/antares_logo",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/antares_especial"
-      },
-      {
-        "nombre": "logo atalaya",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_atalaya",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_atalaya"
-      },
-      {
-        "nombre": "logo_capochetta",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_capochetta",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_capochetta"
-      },
-      {
-        "nombre": "logo_chiken_chill",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_chiken_chill",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_chicken_chill"
-      },
-      {
-        "nombre": "logo_dandy",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_dandy",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_dandy"
-      },
-      {
-        "nombre": "logo_grill",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_grill",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_dandy_grill"
-      },
-      {
-        "nombre": "logo_david_institute",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_david_institute",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_david_sawyer_institute"
-      },
-      {
-        "nombre": "havanna2025",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/havanna2025",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_havanna"
-      },
-      {
-        "nombre": "logo_kansas",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_kansas",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_kansas"
-      },
-      {
-        "nombre": "logo_kentuky",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_kentuky",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_kentucky"
-      },
-      {
-        "nombre": "logo_cabrera",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_cabrera",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_la_cabrera"
-      },
-      {
-        "nombre": "fonte_dor_logo",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/fonte_dor_logo",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_la_fonte"
-      },
-      {
-        "nombre": "logo_puny",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_puny",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_puny"
-      },
-      {
-        "nombre": "logo_rock_fellers",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_rock_fellers",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_rock_fellers"
-      },
-      {
-        "nombre": "logo_sbarro",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_sbarro",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_sbarro"
-      },
-      {
-        "nombre": "logo_sunny",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_sunny",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_sunny"
-      },
-      {
-        "nombre": "logo_confiterias_business",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_confiterias_business",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/confiterias_panaderias_y_chocolaterias_especial"
-      },
-      {
-        "nombre": "logo_restaurantes_business",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_restaurantes_business",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/especial_gastronomia"
-      }
-    ],
-    "legales": "PROMOCIÓN VÁLIDA TODOS LOS JUEVES Y VIERNES DESDE EL 16 DE JULIO HASTA EL 31 DE DICIEMBRE DE 2026 EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE 20% DE REINTEGRO PARA COMPRAS REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA SIGNATURE Y MASTERCARD BLACK (PAQUETES LOGROS Y SOLIDEZ) Y VISA Y MASTERCARD PLATINUM (PAQUETES EVOLUCIÓN Y EXPERIENCIA) EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVÉS DE LECTURA DE CÓDIGO QR O TECNOLOGÍA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGÍA SIN CONTACTO (NFC) SERÁ VALIDADA ÚNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. TOPE DE REINTEGRO DE $\nPESOS\n20.000 POR TRANSACCIÓN. EL MISMO SE VERÁ REFLEJADO COMO BONIFICACIÓN HASTA EN EL RESUMEN SIGUIENTE A AQUEL EN EL QUE INGRESE EL CONSUMO. NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS VIGENTES. LA PROMOCIÓN NO APLICA EN COMPRAS REALIZADAS CON TARJETA A TRAVÉS DE MPOS Y/O BOTÓN DE PAGO S.A. Y COMPRAS CON BILLETERAS VIRTUALES, PLATAFORMAS DE PAGO, Y/O PORTALES DE PAGO ON-LINE. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n200.000.- , EL CLIENTE RECIBE UN REINTEGRO DE $\nPESOS\n20.000.- PARA MÁS INFORMACIÓN O LIMITACIONES APLICABLES CONSULTE EN EL 0810-222-2776. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO AL CONTADO, EN CONCORDANCIA CON LA RESOLUCIÓN 51 Y 240–E/2017. MINISTERIO DE PRODUCCIÓN DE LA NACIÓN, SECRETARÍA DE COMERCIO. BANCO DE LA PROVINCIA DE BUENOS AIRES. CUIT 33-99924210-9. CALLE 7 N°726. LA PLATA. PROVINCIA DE BUENOS AIRES. CARTERA DE CONSUMO."
+    "categoria": "beneficios de Delivery",
+    "titulo": "Todos los domingos",
+    "rubro": null,
+    "porcentaje": "25% + 20%",
+    "condiciones": null,
+    "locales_adheridos": [],
+    "legales": "(*) COSTO FINANCIERO TOTAL NOMINAL ANUAL 0,00%. INTERÉS: TASA NOMINAL ANUAL 0,00%. TASA EFECTIVA ANUAL 0,00%. PROMOCIÓN VÁLIDA LOS DÍAS DOMINGO DEL 1 DE ENERO AL 31 DE MARZO DE 2027, EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE 25% DE DESCUENTO PARA COMPRAS REALIZADAS CON LAS TARJETAS DE CRÉDITO MASTERCARD Y 20% DE DESCUENTO REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA EN COMERCIOS ADHERIDOS, EXCLUSIVO COMPRAS EN UN PAGO SIN INTERÉS. TOPE DE REINTEGRO MASTERCARD $\nPESOS\n6.000.- TOPE DE REINTEGRO VISA $\nPESOS\n5.000.- POR TRANSACCIÓN. EL MISMO SE VERÁ REFLEJADO COMO BONIFICACIÓN HASTA EN EL RESUMEN SIGUIENTE A AQUEL EN EL QUE INGRESE EL CONSUMO. NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS VIGENTES. LA PROMOCIÓN NO APLICA EN COMPRAS REALIZADAS CON TARJETA A TRAVÉS DE MPOS Y/O BOTÓN DE PAGO S.A. Y COMPRAS CON BILLETERAS VIRTUALES, PLATAFORMAS DE PAGO, Y/O PORTALES DE PAGO ON-LINE. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n30.000.- CON TARJETA MASTER RECIBE UN REINTEGRO DE $\nPESOS\n6.000.- EN UNA COMPRA DE $\nPESOS\n30.000.- CON TARJETA VISA RECIBE UN REINTEGRO DE $\nPESOS\n5.000.- PARA MÁS INFORMACIÓN COMUNÍQUESE AL 0810-222-2776. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO AL CONTADO, EN CONCORDANCIA CON LA RESOLUCIÓN 51 Y 240–E/2017. MINISTERIO DE PRODUCCIÓN DE LA NACIÓN, SECRETARÍA DE COMERCIO. BANCO DE LA PROVINCIA DE BUENOS AIRES. CUIT 33-99924210-9. CALLE 7 N°726. LA PLATA. PROVINCIA DE BUENOS AIRES. CARTERA DE CONSUMO/COMERCIAL."
   },
   {
     "categoria": "beneficios de Viveros",
@@ -1054,36 +918,6 @@
       }
     ],
     "legales": "(*) COSTO FINANCIERO TOTAL NOMINAL ANUAL 0,00%. INTERÉS: TASA NOMINAL ANUAL 0,00%. TASA EFECTIVA ANUAL 0,00%. PROMOCIÓN VÁLIDA TODOS LOS DÍAS DESDE EL 1 DE SEPTIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026 EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE SOLO CUATRO (4) CUOTAS Y SOLO SEIS (6) CUOTAS SIN INTERÉS PARA COMPRAS REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA Y/O MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVES DE LECTURA DE CÓDIGO QR O TECNOLOGIA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGIA SIN CONTACTO (NFC) SERÁ VALIDADA UNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS VIGENTES. LA PROMOCIÓN NO APLICA EN COMPRAS REALIZADAS CON TARJETA A TRAVÉS DE MPOS Y/O BOTÓN DE PAGO S.A. Y COMPRAS CON BILLETERAS VIRTUALES, PLATAFORMAS DE PAGO, Y/O PORTALES DE PAGO ON-LINE. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n40.000.- EN CUATRO CUOTAS SIN INTERÉS, EL CLIENTE ABONARÁ CUATRO CUOTAS MENSUALES DE $\nPESOS\n10.000.- CADA UNA. PARA MÁS INFORMACIÓN O LIMITACIONES APLICABLES CONSULTE EN EL 0810-222-2776. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO AL CONTADO, EN CONCORDANCIA CON LA RESOLUCIÓN 51 Y 240–E/2017. MINISTERIO DE PRODUCCIÓN DE LA NACIÓN, SECRETARÍA DE COMERCIO. BANCO DE LA PROVINCIA DE BUENOS AIRES. CUIT 33-99924210-9. CALLE 7 N°726. LA PLATA. CARTERA DE CONSUMO/COMERCIAL."
-  },
-  {
-    "categoria": "beneficios de Iconografia_Beneficios_salud",
-    "titulo": "Todos los días",
-    "rubro": "En Argenetics",
-    "porcentaje": "12",
-    "condiciones": "Con tus tarjetas de crédito Visa y/o Mastercard.",
-    "locales_adheridos": [
-      {
-        "nombre": "logo_argenetics",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/logo_argenetics",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/regular_servicios_de_salud"
-      }
-    ],
-    "legales": "(*) COSTO FINANCIERO TOTAL NOMINAL ANUAL 0,00%. INTERÉS: TASA NOMINAL ANUAL 0,00%. TASA EFECTIVA ANUAL 0,00%. (1) PROMOCIÓN VÁLIDA TODOS LOS DÍAS DESDE EL 7 DE AGOSTO HASTA EL 31 DE DICIEMBRE DE 2026 EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE HASTA DOCE (12) CUOTAS SIN INTERÉS PARA COMPRAS REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA Y/O MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVES DE LECTURA DE CÓDIGO QR O TECNOLOGIA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGIA SIN CONTACTO (NFC) SERÁ VALIDADA UNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS VIGENTES. LA PROMOCIÓN NO APLICA EN COMPRAS REALIZADAS CON TARJETA A TRAVÉS DE MPOS Y/O BOTÓN DE PAGO S.A. Y COMPRAS CON BILLETERAS VIRTUALES, PLATAFORMAS DE PAGO, Y/O PORTALES DE PAGO ON-LINE. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n120.000.- EN DOCE CUOTAS SIN INTERÉS, EL CLIENTE ABONARÁ DOCE CUOTAS MENSUALES DE $\nPESOS\n10.000.- CADA UNA. (2) PROMOCIÓN VÁLIDA TODOS LOS DÍAS DESDE EL 1 DE SEPTIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026 EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE SOLO CUATRO (4) CUOTAS Y SOLO SEIS (6) CUOTAS SIN INTERÉS PARA COMPRAS REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA Y/O MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVES DE LECTURA DE CÓDIGO QR O TECNOLOGIA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGIA SIN CONTACTO (NFC) SERÁ VALIDADA UNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS VIGENTES. LA PROMOCIÓN NO APLICA EN COMPRAS REALIZADAS CON TARJETA A TRAVÉS DE MPOS Y/O BOTÓN DE PAGO S.A. Y COMPRAS CON BILLETERAS VIRTUALES, PLATAFORMAS DE PAGO, Y/O PORTALES DE PAGO ON-LINE. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n40.000.- EN CUATRO CUOTAS SIN INTERÉS, EL CLIENTE ABONARÁ CUATRO CUOTAS MENSUALES DE $\nPESOS\n10.000.- CADA UNA. PARA MÁS INFORMACIÓN COMUNÍQUESE AL 0810-222-2776. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO AL CONTADO, EN CONCORDANCIA CON LA RESOLUCIÓN 51 Y 240–E/2017. MINISTERIO DE PRODUCCIÓN DE LA NACIÓN, SECRETARÍA DE COMERCIO. BANCO DE LA PROVINCIA DE BUENOS AIRES. CUIT 33-99924210-9. CALLE 7 N°726. LA PLATA. PROVINCIA DE BUENOS AIRES. CARTERA DE CONSUMO/COMERCIAL."
-  },
-  {
-    "categoria": "beneficios de Iconografia_Beneficios_salud",
-    "titulo": "Todos los días",
-    "rubro": "En Servicios de salud",
-    "porcentaje": "4 y 6",
-    "condiciones": "Con tus tarjetas de crédito Visa y/o Mastercard.",
-    "locales_adheridos": [
-      {
-        "nombre": "otras_empresas",
-        "logo": "https://www.bancoprovincia.com.ar/CDN/Get/otras_empresas",
-        "url": "https://www.bancoprovincia.com.ar/CDN/Get/regular_servicios_salud"
-      }
-    ],
-    "legales": "(*) COSTO FINANCIERO TOTAL NOMINAL ANUAL 0,00%. INTERÉS: TASA NOMINAL ANUAL 0,00%. TASA EFECTIVA ANUAL 0,00%. (1) PROMOCIÓN VÁLIDA TODOS LOS DÍAS DESDE EL 7 DE AGOSTO HASTA EL 31 DE DICIEMBRE DE 2026 EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE HASTA DOCE (12) CUOTAS SIN INTERÉS PARA COMPRAS REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA Y/O MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVES DE LECTURA DE CÓDIGO QR O TECNOLOGIA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGIA SIN CONTACTO (NFC) SERÁ VALIDADA UNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS VIGENTES. LA PROMOCIÓN NO APLICA EN COMPRAS REALIZADAS CON TARJETA A TRAVÉS DE MPOS Y/O BOTÓN DE PAGO S.A. Y COMPRAS CON BILLETERAS VIRTUALES, PLATAFORMAS DE PAGO, Y/O PORTALES DE PAGO ON-LINE. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n120.000.- EN DOCE CUOTAS SIN INTERÉS, EL CLIENTE ABONARÁ DOCE CUOTAS MENSUALES DE $\nPESOS\n10.000.- CADA UNA. (2) PROMOCIÓN VÁLIDA TODOS LOS DÍAS DESDE EL 1 DE SEPTIEMBRE HASTA EL 31 DE DICIEMBRE DE 2026 EN EL ÁMBITO DE CABA, GRAN BUENOS AIRES Y DE LA PROVINCIA DE BUENOS AIRES. BENEFICIO DE SOLO CUATRO (4) CUOTAS Y SOLO SEIS (6) CUOTAS SIN INTERÉS PARA COMPRAS REALIZADAS CON LAS TARJETAS DE CRÉDITO VISA Y/O MASTERCARD EMITIDAS POR EL BANCO PROVINCIA EN COMERCIOS ADHERIDOS, DE FORMA FÍSICA O DIGITALIZADAS EN CUENTA DNI, A TRAVES DE LECTURA DE CÓDIGO QR O TECNOLOGIA SIN CONTACTO (NFC). LA MODALIDAD DE PAGO MEDIANTE TECNOLOGIA SIN CONTACTO (NFC) SERÁ VALIDADA UNICAMENTE PARA TARJETAS VISA CRÉDITO Y EN DISPOSITIVOS CON SISTEMA OPERATIVO ANDROID. NO ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS VIGENTES. LA PROMOCIÓN NO APLICA EN COMPRAS REALIZADAS CON TARJETA A TRAVÉS DE MPOS Y/O BOTÓN DE PAGO S.A. Y COMPRAS CON BILLETERAS VIRTUALES, PLATAFORMAS DE PAGO, Y/O PORTALES DE PAGO ON-LINE. EJEMPLO REPRESENTATIVO: EN UNA COMPRA DE $\nPESOS\n40.000.- EN CUATRO CUOTAS SIN INTERÉS, EL CLIENTE ABONARÁ CUATRO CUOTAS MENSUALES DE $\nPESOS\n10.000.- CADA UNA. PARA MÁS INFORMACIÓN COMUNÍQUESE AL 0810-222-2776. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO AL CONTADO, EN CONCORDANCIA CON LA RESOLUCIÓN 51 Y 240–E/2017. MINISTERIO DE PRODUCCIÓN DE LA NACIÓN, SECRETARÍA DE COMERCIO. BANCO DE LA PROVINCIA DE BUENOS AIRES. CUIT 33-99924210-9. CALLE 7 N°726. LA PLATA. PROVINCIA DE BUENOS AIRES. CARTERA DE CONSUMO/COMERCIAL."
   },
   {
     "categoria": "beneficios de gimnasio",

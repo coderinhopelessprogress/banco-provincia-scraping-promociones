@@ -23,19 +23,18 @@ Este script accede a la sección de beneficios de bancoprovincia.com.ar (www.ban
 9. Segunda pasada: al terminar el recorrido, cada categoría que falló por una excepción se reintenta una sola vez. Si se recupera, se quita de los errores; si vuelve a fallar, queda registrada con ambos mensajes.
 10. Al final escribe todo en ./data/productos.json e informa en consola el total de beneficios guardados, cuántas categorías se recuperaron en la segunda pasada y el detalle de las que quedaron con error, si las hubo.
 
-Resultado de la última corrida (29/12/2026)
-- 35 categorías encontradas en el índice principal.
+Resultado de la última corrida (31/12/2026)
+- 33 categorías encontradas en el índice principal.
 - 3 externas (Provincia Compras, Mastercard, Beneficios VISA) omitidas a propósito.
-- 32 categorías internas recorridas, 0 con error. Dos de ellas son categorías “paraguas” (Entretenimientos y Hogar y Deco), que se resolvieron entrando a sus 7 sub-rubros (4 y 3 respectivamente).
-- 71 beneficios/promociones guardados en total en el JSON final.
-- 1 de esas categorías (“Adelantate verano”) es una landing de campaña sin promociones propias: enlaza a 6 categorías que se procesan por separado (ver patrón 5).
-- La grilla de CDNI tuvo 16 tarjetas en esta corrida (2 de ellas sin legal, ver patrón 2).
-- La salida no muestra categorías reintentadas ni enlaces rotos.
+- 30 categorías internas recorridas, 0 con error. Dos son categorías “paraguas” (Entretenimientos y Hogar y Deco), resueltas entrando a sus 7 sub-rubros (4 y 3).
+- 65 beneficios/promociones guardados en el JSON final.
+- “Adelantate verano” es una landing de campaña sin promociones propias: enlaza a 6 categorías que se procesan por separado (ver patrón 5).
+- La grilla de CDNI tuvo 13 tarjetas, todas con su modal.
 
-Cambios respecto a la corrida anterior (10/11/2026: 38 categorías, 79 beneficios)
-El sitio actualiza sus promociones periódicamente, así que las categorías y los beneficios pueden variar entre corridas:
-- El índice pasó de 38 a 35 categorías, y los beneficios de 79 a 71.
-- La grilla de CDNI pasó de 21 a 16 tarjetas.
+Cambios respecto a la corrida anterior (29/12/2026: 35 categorías, 71 beneficios)
+- Ya no aparecen: especial_indumentaria, gastronomia e Iconografia_Beneficios_salud.
+- Categoría nueva: Delivery (1 promoción).
+- La grilla de CDNI pasó de 16 a 13 tarjetas.
 
  Patrones de página identificados
 El sitio no usa una sola estructura de HTML para todas las categorías; se identificaron 5 patrones distintos, y el script los detecta automáticamente en cada categoría, en este orden: artículo(s), grilla CDNI, listado de resultados, sub-rubros y landing de campaña.
